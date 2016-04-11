@@ -9,3 +9,5 @@
 4. <b>Emotion Deltas for seeing changing emotions: </b> As an extension to the above point, if certain fields for some web pages do change, these values could be stored as a change-log, instead of just updating the previous values (store them in a timestamped dict, or tuple list, perhaps?). This way, the changing trends might be observable.
 
 5. <b>Storing last run state: </b> If Bo is taken down for maintenance, you should be able to resume it starting at the web page that it was last processing. Currently, it just restarts from the CSV roots. This might work well with point (3).
+
+6. The objects are currently storing their parent URLs (who redirected them), because we can. Can we use these in some way? Perhaps see which pages are important through [PageRank](https://en.wikipedia.org/wiki/PageRank).
